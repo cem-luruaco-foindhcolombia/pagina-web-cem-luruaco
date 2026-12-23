@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Comité Ejecutivo Municipal CEM Luruaco de FOINDHCOLOMBIA. Promoción, defensa y protección de los Derechos Humanos; articulación y gestión de iniciativas comunitarias.">
+  <meta name="theme-color" content="#09264a">
+  <title>CEM Luruaco | FOINDHCOLOMBIA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--navy:#08264b;--navy2:#103a66;--gold:#d8ad4d;--ink:#172638;--muted:#627184;--paper:#f5f7fa;--white:#fff;--line:#e2e8ef;--teal:#087e83}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",Arial,sans-serif;line-height:1.65}
+    a{color:inherit} .topline{height:5px;background:linear-gradient(90deg,var(--gold),#f2d68d,var(--gold))}
+    .banner{background:var(--navy);padding:12px max(20px,calc((100% - 1180px)/2));}
+    .banner img{display:block;width:100%;max-width:950px;max-height:160px;object-fit:contain;object-position:left center;margin:auto}
+    .banner-name{max-width:1180px;margin:auto;color:#fff;text-align:center;font-size:13px;letter-spacing:.12em;line-height:1.6}.banner-name strong{font-size:22px;color:var(--gold);letter-spacing:.18em}
+    .brand-mark{display:grid;place-items:center;width:43px;height:43px;border:2px solid var(--gold);border-radius:50%;background:var(--navy);color:#fff;font-weight:700;font-size:12px;flex:0 0 auto}
+    .seal-text{display:grid;place-items:center;aspect-ratio:1;border:2px solid var(--gold);border-radius:50%;color:var(--navy);font-family:Georgia,serif;font-size:64px;font-weight:bold;line-height:1.05;text-align:center;padding:25px}.seal-text span{font-size:28px;letter-spacing:.1em}.seal-text small{font:600 11px Arial,sans-serif;letter-spacing:.14em;margin-top:8px}
+    header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+    .nav{max-width:1180px;margin:auto;padding:0 22px;min-height:66px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+    .brand{display:flex;align-items:center;gap:11px;text-decoration:none;font-weight:700;color:var(--navy);letter-spacing:.02em}
+    .brand img{width:43px;height:43px;object-fit:contain}.brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:.1em}
+    nav{display:flex;gap:21px;align-items:center;flex-wrap:wrap}nav a{text-decoration:none;color:#34465a;font-size:13px;font-weight:600}nav a:hover{color:var(--teal)}
+    .hero{background:radial-gradient(circle at 85% 15%,#1a4b79 0,transparent 32%),linear-gradient(120deg,#071f3d,#0b3159);color:white;overflow:hidden}
+    .hero-inner{max-width:1180px;margin:auto;padding:76px 22px 78px;display:grid;grid-template-columns:1.25fr .75fr;gap:45px;align-items:center}
+    .eyebrow{color:#f1ce7a;text-transform:uppercase;letter-spacing:.16em;font-size:11px;font-weight:700}
+    h1,h2,h3,p{margin-top:0}h1{font-family:"Playfair Display",Georgia,serif;font-size:clamp(38px,5vw,62px);line-height:1.08;margin:15px 0 20px;max-width:720px}
+    .hero p{color:#d9e4ef;font-size:17px;max-width:660px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:27px}.btn{display:inline-block;text-decoration:none;padding:12px 18px;border-radius:5px;font-weight:700;font-size:13px}.btn-gold{background:var(--gold);color:#122b48}.btn-outline{border:1px solid #91a9c2;color:#fff}
+    .seal-wrap{display:flex;justify-content:center;align-items:center}.seal{width:min(300px,80%);background:white;border:7px solid rgba(216,173,77,.9);border-radius:50%;padding:12px;box-shadow:0 20px 60px #00152b80}.seal img{display:block;width:100%;border-radius:50%}
+    .strip{background:#fff;border-bottom:1px solid var(--line)}.strip-inner{max-width:1180px;margin:auto;padding:18px 22px;display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+    .strip strong{display:block;color:var(--navy);font-size:13px}.strip span{font-size:12px;color:var(--muted)}
+    main{max-width:1180px;margin:auto;padding:62px 22px}.section-head{max-width:760px;margin-bottom:28px}.kicker{font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:var(--teal);font-weight:700}.section-head h2{font-family:"Playfair Display",Georgia,serif;font-size:clamp(29px,3.5vw,40px);color:var(--navy);line-height:1.2;margin:9px 0 12px}.section-head p{color:var(--muted)}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:23px;box-shadow:0 7px 25px #17314b08}.card img{width:78px;height:112px;object-fit:contain;object-position:left center;margin-bottom:10px}.card h3{font-size:17px;color:var(--navy);margin-bottom:8px}.card p{font-size:14px;color:var(--muted);margin:0}
+    .about{display:grid;grid-template-columns:.9fr 1.1fr;gap:42px;align-items:center;margin-top:70px}.about-panel{background:var(--navy);color:#fff;border-radius:12px;padding:32px}.about-panel h3{font-family:"Playfair Display",Georgia,serif;font-size:26px}.about-panel p{color:#d8e3ee;font-size:14px}.about-panel .motto{color:#f1ce7a;font-weight:700}
+    .about-copy h2{font-family:"Playfair Display",Georgia,serif;color:var(--navy);font-size:34px;line-height:1.2}.about-copy p{color:var(--muted)}
+    .programs{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.program{padding:20px;background:#fff;border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:7px}.program b{color:var(--navy);display:block;margin-bottom:5px}.program span{color:var(--muted);font-size:13px}
+    .cooperation{background:#eaf0f5;border-top:1px solid #dbe4ed;border-bottom:1px solid #dbe4ed}.cooperation-inner{max-width:1180px;margin:auto;padding:58px 22px;display:grid;grid-template-columns:1.1fr .9fr;gap:38px;align-items:center}.cooperation h2{font-family:"Playfair Display",Georgia,serif;color:var(--navy);font-size:36px;line-height:1.2}.cooperation p{color:#536579}.cooperation ul{padding-left:20px;color:#40546a}.cooperation li{margin:7px 0}
+    .notice{font-size:12px;color:#647487;border-left:3px solid var(--gold);padding:10px 13px;background:#fff}
+    .contact{display:grid;grid-template-columns:1fr 1fr;gap:22px}.contact-card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:25px}.contact-line{margin:13px 0;color:#40546a;font-size:14px}.contact-line b{display:block;color:var(--navy);font-size:12px;text-transform:uppercase;letter-spacing:.08em}
+    footer{background:#061a32;color:#d6e0eb;padding:30px 22px}.foot{max-width:1180px;margin:auto;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}.foot strong{color:#fff}.foot small{color:#a9bbce}
+    @media(max-width:820px){.hero-inner,.about,.cooperation-inner{grid-template-columns:1fr}.hero-inner{padding:55px 22px}.seal{width:210px}.grid{grid-template-columns:1fr}.nav{padding-top:10px;padding-bottom:10px;align-items:flex-start;flex-direction:column}nav{gap:12px}.programs{grid-template-columns:1fr}.contact{grid-template-columns:1fr}.banner img{max-height:115px}}
+  </style>
+</head>
+<body>
+  <div class="topline"></div>
+  <div class="banner"><div class="banner-name">FUNDACIÓN ÓRGANO INTERNACIONAL DE LOS DERECHOS HUMANOS COLOMBIA<br><strong>FOINDHCOLOMBIA</strong></div></div>
+  <header>
+    <div class="nav">
+      <a class="brand" href="#inicio"><span class="brand-mark">CEM</span><span>CEM LURUACO<small>COMITÉ EJECUTIVO MUNICIPAL</small></span></a>
+      <nav aria-label="Navegación principal">
+        <a href="#institucional">Institucional</a><a href="#lineas">Líneas de trabajo</a><a href="#cooperacion">Cooperación</a><a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+  <section class="hero" id="inicio">
+    <div class="hero-inner">
+      <div>
+        <div class="eyebrow">FOINDHCOLOMBIA · Luruaco, Atlántico</div>
+        <h1>Promover, defender y proteger los Derechos Humanos.</h1>
+        <p>Somos el Comité Ejecutivo Municipal de FOINDHCOLOMBIA en Luruaco. Trabajamos por el fortalecimiento institucional, la articulación comunitaria y el impulso de iniciativas que contribuyan a transformar comunidades.</p>
+        <div class="actions"><a class="btn btn-gold" href="#cooperacion">Conozca nuestra gestión</a><a class="btn btn-outline" href="#contacto">Contáctenos</a></div>
+      </div>
+      <div class="seal-wrap"><div class="seal"><div class="seal-text">CEM<br><span>LURUACO</span><small>FOINDHCOLOMBIA</small></div></div></div>
+    </div>
+  </section>
+  <div class="strip"><div class="strip-inner">
+    <div><strong>Identidad institucional</strong><span>Comité de FOINDHCOLOMBIA</span></div>
+    <div><strong>Territorio</strong><span>Luruaco, Atlántico · Colombia</span></div>
+    <div><strong>Proyección</strong><span>Articulación municipal y nacional</span></div>
+    <div><strong>Principio de trabajo</strong><span>Transparencia y trazabilidad</span></div>
+  </div></div>
+  <main>
+    <section id="institucional">
+      <div class="section-head"><div class="kicker">Nuestra labor</div><h2>Una presencia institucional al servicio de las comunidades</h2><p>El CEM Luruaco forma parte de la estructura territorial de la Fundación Órgano Internacional de los Derechos Humanos – FOINDHCOLOMBIA. Su trabajo se orienta a fortalecer la presencia territorial de la Fundación y contribuir a la promoción, protección y defensa de los Derechos Humanos.</p></div>
+      <div class="grid">
+        <article class="card"><h3>Promoción</h3><p>Sensibilización, educación y formación en Derechos Humanos, participación comunitaria y convivencia.</p></article>
+        <article class="card"><h3>Defensa</h3><p>Orientación, asesoría y articulación institucional ante situaciones que puedan afectar el ejercicio de los Derechos Humanos.</p></article>
+        <article class="card"><h3>Protección</h3><p>Atención y acompañamiento institucional a poblaciones vulnerables y personas defensoras de Derechos Humanos, dentro de las competencias correspondientes.</p></article>
+      </div>
+    </section>
+    <section class="about">
+      <div class="about-panel"><div class="eyebrow">Nuestra identidad</div><h3>“Transformando comunidades”</h3><p>Una labor construida desde el territorio, con organización, compromiso y articulación entre los niveles municipal, departamental y nacional de FOINDHCOLOMBIA.</p><p class="motto">CEM – LURUACO · ATLÁNTICO</p></div>
+      <div class="about-copy"><div class="kicker">Organización y gestión</div><h2>Planeación, acompañamiento y trabajo articulado</h2><p>El Comité desarrolla procesos de organización interna, gestión documental, planeación institucional y seguimiento a iniciativas sociales y comunitarias.</p><p>También acompaña, dentro de sus competencias, a las <strong>organizaciones adscritas a FOINDHCOLOMBIA</strong>, promoviendo el fortalecimiento administrativo, la formulación de iniciativas y la coordinación con los niveles departamental y nacional.</p></div>
+    </section>
+    <section id="lineas" style="margin-top:72px">
+      <div class="section-head"><div class="kicker">Prioridades institucionales</div><h2>Líneas de trabajo</h2><p>Estas líneas recogen los programas y prioridades de planeación institucional del Comité.</p></div>
+      <div class="programs">
+        <div class="program"><b>Protección y Atención Integral</b><span>Promover rutas de orientación, atención y articulación institucional.</span></div>
+        <div class="program"><b>Promoción y Cultura de Derechos Humanos</b><span>Impulsar formación, sensibilización y cultura de respeto por los derechos.</span></div>
+        <div class="program"><b>Monitoreo y Alerta Temprana</b><span>Fortalecer capacidades de observación territorial y comunicación de situaciones de riesgo.</span></div>
+        <div class="program"><b>Juventud y Prevención de Riesgos</b><span>Promover iniciativas formativas y comunitarias dirigidas a la juventud.</span></div>
+      </div>
+    </section>
+  </main>
+  <section class="cooperation" id="cooperacion">
+    <div class="cooperation-inner">
+      <div><div class="kicker">Articulación y cooperación</div><h2>Conectamos iniciativas territoriales con oportunidades de apoyo.</h2><p>El CEM Luruaco adelanta gestiones de identificación de oportunidades de apoyo, donaciones y cooperación institucional, y promueve la formulación de proyectos acordes con las necesidades de las comunidades y las capacidades de los comités.</p><p>En el marco de la autorización institucional comunicada por FOINDHCOLOMBIA, esta labor comprende la búsqueda y articulación de oportunidades para iniciativas del CEM Luruaco y de comités de la Fundación en otros municipios de Colombia.</p></div>
+      <div>
+        <ul><li>Identificación de convocatorias y fuentes de financiación.</li><li>Formulación y organización técnica de proyectos.</li><li>Articulación con entidades públicas, fundaciones y organismos de cooperación.</li><li>Acompañamiento a iniciativas de organizaciones adscritas a FOINDHCOLOMBIA.</li></ul>
+        <div class="notice">La presentación de iniciativas no implica aprobación, adjudicación ni recepción automática de recursos. Cada proyecto y eventual financiación estará sujeto a los procedimientos, autorizaciones y requisitos aplicables.</div>
+      </div>
+    </div>
+  </section>
+  <main id="contacto">
+    <div class="section-head"><div class="kicker">Comunicación institucional</div><h2>Contacto CEM Luruaco</h2><p>Para comunicaciones institucionales, propuestas de cooperación y consultas sobre nuestras líneas de trabajo, puede contactarnos a través de los siguientes canales.</p></div>
+    <div class="contact">
+      <div class="contact-card">
+        <div class="contact-line"><b>Correo electrónico</b><a href="mailto:comitefoindhcluruacoatl@gmail.com">comitefoindhcluruacoatl@gmail.com</a></div>
+        <div class="contact-line"><b>Teléfono / celular</b><a href="tel:+573145311578">+57 314 531 1578</a></div>
+        <div class="contact-line"><b>Dirección</b>Carrera 12 No. 13-119, barrio La Esperanza, Luruaco, Atlántico, Colombia.</div>
+      </div>
+      <div class="contact-card">
+        <div class="kicker">Adscripción institucional</div><h3 style="color:var(--navy)">FOINDHCOLOMBIA</h3>
+        <p style="color:var(--muted);font-size:14px">Fundación Órgano Internacional de los Derechos Humanos Colombia.</p>
+        <p style="color:var(--muted);font-size:14px">El CEM Luruaco es un comité municipal de la Fundación. Este sitio presenta su actividad y canales de contacto institucional.</p>
+        <a class="btn btn-gold" href="mailto:comitefoindhcluruacoatl@gmail.com?subject=Contacto%20institucional%20CEM%20Luruaco">Escribir al Comité</a>
+      </div>
+    </div>
+  </main>
+  <footer><div class="foot"><div><strong>COMITÉ EJECUTIVO MUNICIPAL – CEM LURUACO</strong><br><small>FOINDHCOLOMBIA · Luruaco, Atlántico, Colombia</small></div><small>“Transformando comunidades” · Sitio institucional del CEM Luruaco</small></div></footer>
+</body>
+</html>
